@@ -1,0 +1,34 @@
+# Carpetas de compilación
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Archivos de usuario y temporales
+*.rsuser
+*.cache
+*.log
+*.tmp
+
+# Resultados de tests
+[Tt]est[Rr]esult*/
+[Dd]ebug/
+[Rr]elease/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Variables de entorno locales / secretos
+*.env
+appsettings.*.local.json

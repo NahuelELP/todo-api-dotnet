@@ -65,3 +65,8 @@ ProyectoTODO/
   para não expor a entidade diretamente.
 - **Controllers/** — Os controladores que expõem os *endpoints* HTTP do CRUD.
 - **Migrations/** — As migrações geradas pelo EF Core, que descrevem a criação e a evolução das tabelas.
+
+## Nota sobre o desenvolvimento
+
+Esta API foi desenvolvida com ajudas simples do **Claude Code**. A direção, as decisões de
+desenho e as instruções foram do autor; o Claude Code apoiou na escrita do código passo a passo.
